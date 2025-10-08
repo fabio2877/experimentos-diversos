@@ -1,0 +1,23 @@
+# Base: Ubuntu minimal
+FROM ubuntu:24.04
+
+# Evita perguntas interativas durante a instalação
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Atualiza o sistema e instala ferramentas básicas
+RUN apt-get update && apt-get install -y \
+    curl \
+    git \
+    vim \
+    python3 \
+    python3-pip \
+    && rm -rf /var/lib/apt/lists/*
+
+# Define o diretório de trabalho dentro do container
+WORKDIR /app
+
+# Copia todos os arquivos locais para dentro do container
+COPY . .
+
+# Comando padrão ao iniciar o container
+CMD ["bash"]
