@@ -24,7 +24,7 @@
 ---
 
 ### 🧠 Interesses
-- Filosofia da linguagem  e programação 🗣️  
+- Filosofia da linguagem (atuo como professor de filosofia no ensino médio) e programador freelancer  🗣️  
 - Inteligência Artificial e aprendizado de máquina 🤖  
 - Tradução e análise de textos clássicos com ferramentas digitais 📜  
 
